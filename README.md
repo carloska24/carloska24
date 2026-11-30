@@ -5,7 +5,7 @@
 <h1 align="center">Carlos Alexandre Duarte Pereira</h1>
 
 <p align="center">
-  <strong>Desenvolvimento de Sistemas · Ciência de Dados · Eletrônica</strong>
+  <strong>Software Development | Data Science | Big Data | Information Technology.</strong>
 </p>
 
 <p align="center">
